@@ -1,55 +1,57 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Youssef Mohamed</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=psyousef60-alt"><img src="https://www.gitskins.com/api/section/stats?username=psyousef60-alt&theme=github-dark&mode=dark" alt="psyousef60-alt's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=psyousef60-alt&theme=nightowl&hide_border=true&cache_seconds=86400" alt="psyousef60-alt's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=psyousef60-alt&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=psyousef60-alt&theme=github-dark&mode=dark" alt="Youssef Mohamed's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=psyousef60-alt&theme=github-dark&mode=dark" alt="psyousef60-alt's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img </p>
-
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="www.linkedin.com/in/yousef-mohamed-162419382" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=psyousef60-alt&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=psyousef60-alt&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=psyousef60-alt&theme=github-dark&mode=dark" />
-</picture>
-
 <div align="center">
-  <!---->
+
+# Youssef Mohamed
+
+**AI & Machine Learning Engineer · Systems & Backend Developer · Competitive Programmer**
+
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/yousef-mohamed-162419382)
+[[https://img.shields.io/badge/Codeforces-RunTimeTerror00-1F8ACB?style=flat-square&logo=codeforces&logoColor=white]](https://codeforces.com/profile/RunTimeTerror00)
+[[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white]](mailto:your.email@example.com)
+
 </div>
 
-<p align="center"><sub>Youssef Mohamed · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=psyousef60-alt">GitSkins</a></sub></p>
+---
+
+### About
+
+Artificial Intelligence undergraduate (Delta University × University of Plymouth dual-degree program) focused on **applied machine learning, real-time telemetry diagnostics, agentic RAG systems, and scalable backend engineering**.
+
+- **Current Focus:** Physics-informed anomaly detection, multi-agent RAG architectures (`LangGraph` + `Qdrant`), and production-grade web tooling.
+- **Leadership:** Vice of the Technical & Academic Team (TAT) at **MindCoders**, designing hands-on engineering workshops, curricula, and interactive learning platforms.
+- **Credentials:** Huawei HCIA-AI V4.0 certified; active competitive programmer in C++ and Python.
+
+---
+
+### Selected Work
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **PhysGPU-Guard** | Real-time physics-informed unsupervised anomaly detection and root-cause diagnostics for GPU telemetry (~1.1 ms live latency). | Python, NVML, Scikit-learn, One-Class SVM |
+| **ScholarGraph-RAG** | Local multi-agent Agentic RAG research assistant with hybrid dense + BM25 retrieval and self-correcting relevance grading. | Python, LangGraph, Qdrant |
+| **MindCoders Git & GitHub Academy** | Bilingual (AR/EN) interactive Git simulator, rescue missions, and workshop platform for live instruction. | Next.js, TypeScript, Tailwind CSS, Supabase |
+
+*(Link each project title above to its repository once public.)*
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | [https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white] [https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white] [https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white] [https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white] |
+| **AI & Data** | [https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white] [https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white] [https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white] [https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white] |
+| **Backend & Web** | [https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white] [https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white] [https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white] [https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white] |
+| **DevOps & Tools** | [https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white] [https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white] [https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white] [https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white] [https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white] |
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=psyousef60-alt&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=psyousef60-alt&theme=github-dark-blue&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=psyousef60-alt&theme=github-dark&mode=dark" alt="Contribution Activity" width="98%" />
+</p>

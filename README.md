@@ -4,15 +4,15 @@
 
 - 🎓 **Second-year AI undergraduate** — Delta University × University of Plymouth dual-degree programme.
 - 🔬 **Research** — physics-informed, label-free GPU anomaly detection on live telemetry.
-- 🧩 **Current focus** — multi-agent RAG (`LangGraph` + `Qdrant`), local inference with Ollama, production backend tooling.
+- 🧩 **Building now** — multi-agent RAG on `LangGraph` + `Qdrant`, and an Arabic conversational avatar running fully on one laptop.
 - 🏅 **Credentials** — Huawei HCIA-AI V4.0 certified · competitive programmer in C++ and Python.
-- 🧠 **Also working on** — real-time telemetry diagnostics, agentic RAG pipelines, voice cloning and on-device inference.
+- ⚙️ **Comfortable with** — PyTorch and CUDA, local inference with Ollama, Postgres-backed backend services, Docker.
 
 <img src="assets/h-research.png" width="100%" />
 
 **PhysGPU-Guard** — label-free GPU anomaly detection.
 
-A detector built on One-Class SVM and Local Outlier Factor over live GPU telemetry. It is trained on clean operation only, so it needs no labelled faults, and it is evaluated against a separate measurement session with injected faults rather than the data it was fitted on.
+A detector built on One-Class SVM and Local Outlier Factor over live GPU telemetry. It learns clean operation only, so it needs no labelled faults, and it is scored against a separate measurement session with injected faults rather than the data it was fitted on.
 
 <img src="assets/h-building.png" width="100%" />
 
@@ -28,6 +28,8 @@ A language model kept in character behind a rule layer written in Python that de
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/yousef-mohamed-162419382) &nbsp;·&nbsp; [Email](mailto:psyousef60@gmail.com) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/RunTimeTerror00) &nbsp;·&nbsp; [GitHub](https://github.com/psyousef60-alt)
+[LinkedIn](https://www.linkedin.com/in/yousef-mohamed-162419382) &nbsp;·&nbsp; [Email](mailto:psyousef60@gmail.com) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/AC_Terror00) &nbsp;·&nbsp; [GitHub](https://github.com/psyousef60-alt)
+
+<sub>Cairo, Egypt · open to AI and data science internships</sub>
 
 </div>

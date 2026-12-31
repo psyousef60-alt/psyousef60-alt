@@ -28,7 +28,7 @@ A language model kept in character behind a rule layer written in Python that de
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/yousef-mohamed-162419382) &nbsp;·&nbsp; [Email](mailto:psyousef60@gmail.com) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/AC_Terror00) &nbsp;·&nbsp; [GitHub](https://github.com/psyousef60-alt)
+<a href="https://www.linkedin.com/in/yousef-mohamed-162419382"><img src="assets/c-linkedin.png" height="104"></a>&nbsp;&nbsp;<a href="https://github.com/psyousef60-alt"><img src="assets/c-github.png" height="104"></a>&nbsp;&nbsp;<a href="mailto:psyousef60@gmail.com"><img src="assets/c-gmail.png" height="104"></a>&nbsp;&nbsp;<a href="https://codeforces.com/profile/AC_Terror00"><img src="assets/c-codeforces.png" height="104"></a>
 
 <sub>Kafr el-Sheikh, Egypt · open to AI and data science internships</sub>
 

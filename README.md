@@ -23,9 +23,9 @@ Python is the language I think in, and what I want more of sits close to the dat
 
 A small version first, then the awkward cases: that is usually how something gets understood. I read papers with the code open beside them, because a method rarely survives the translation into practice unchanged, and the places where it does not are the interesting ones. Codeforces is the other half of the practice, where a problem has one right answer and the only question is whether I can find it in time. I keep a note of what broke, because the same mistake is cheaper the second time.
 
-<img src="assets/h-beyond.png" alt="Beyond the code" width="100%" />
+<img src="assets/h-competitive.png" alt="Competitive programming" width="100%" />
 
-Outside coursework I play single-player campaign games, and I have been learning chess, which is the most honest feedback I get on how I think: it does not care how confident I felt. Both scratch the same itch, a problem with clear rules and no shortcut.
+Competitive programming is the part of my practice with a stopwatch on it: a problem, a fixed set of rules, and a clock that does not care how elegant the first idea was. I work on Codeforces, mostly in C++, which keeps the cost of every choice visible and carries back into ordinary code. What it teaches is not speed for its own sake but the discipline of reading a problem properly before writing anything, and of recognising a wrong approach early enough to drop it. The feedback is immediate and completely honest, which is why I keep going back.
 
 <img src="assets/h-stack.png" alt="Stack" width="100%" />
 

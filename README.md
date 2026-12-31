@@ -3,13 +3,15 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️Artificial Intelligence undergraduate (Delta University × University of Plymouth dual-degree program) focused on **applied machine learning, real-time telemetry diagnostics, agentic RAG systems, and scalable backend engineering**.
 
-- **Current Focus:** Physics-informed anomaly detection, multi-agent RAG architectures (`LangGraph` + `Qdrant`), and production-grade web tooling.
-- **Leadership:** Vice of the Technical & Academic Team (TAT) at **MindCoders**, designing hands-on engineering workshops, curricula, and interactive learning platforms.
-- **Credentials:** Huawei HCIA-AI V4.0 certified; active competitive programmer in C++ and Python.
+- 🎓 **AI undergraduate, second year**, in the Delta University × University of Plymouth dual-degree programme, working on applied machine learning, real-time telemetry diagnostics, agentic RAG systems and backend engineering.
+- 🔬 **Research:** physics-informed, label-free GPU anomaly detection on live telemetry: a One-Class SVM and Local Outlier Factor detector, evaluated against a separate measurement session with simulated faults.
+- 🧩 **Current focus:** multi-agent RAG architectures (`LangGraph` + `Qdrant`), running models locally with Ollama and OpenAI-compatible endpoints, and production-grade web tooling.
+- 🏅 **Credentials:** Huawei HCIA-AI V4.0 certified; active competitive programmer in C++ and Python.
 
----</em>
+## 🚧 What I'm building now
+
+An **Arabic-speaking conversational avatar of Ibn al-Haytham**, running on one laptop: a language model kept in character behind a rule layer written in Python that decides whether he answers, refuses or deflects, a voice cloned and synthesised on the GPU, and a portrait animated into a face whose words light up as he speaks. The idea underneath it is that a character's behaviour should be code, not a prompt. It is private for now, while it is still being built.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -45,8 +47,11 @@
 > ## Tools
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /></p>
 
+> ## Also working with
+<p align="center">PyTorch · CUDA · Ollama · XTTS v2 voice cloning · LivePortrait · faster-whisper · LangGraph · Qdrant</p>
+
 ## 🔗 Connect with Me
-<p align="center"><a href="www.linkedin.com/in/yousef-mohamed-162419382" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="psyousef60@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/yousef-mohamed-162419382" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:psyousef60@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=psyousef60-alt&theme=github-dark&mode=dark" />

@@ -3,8 +3,8 @@
 <img src="assets/h-about.png" alt="About" width="100%" />
 
 - 🎓 **Second-year Artificial Intelligence student**: Delta University × University of Plymouth dual-degree programme.
-- 📊 **Data scientist**: machine learning focus.
-- 🏆 **Competitive programmer**: Codeforces, handle AC_Terror00.
+- 📊 **Data scientist**: machine learning focus, working in Python.
+- 🏆 **Competitive programmer**: Codeforces, handle AC_Terror00, solving algorithmic problems.
 - 🗣️ **Arabic and English.**
 
 <img src="assets/h-stack.png" alt="Stack" width="100%" />

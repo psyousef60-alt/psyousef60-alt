@@ -30,6 +30,6 @@ A language model kept in character behind a rule layer written in Python that de
 
 [LinkedIn](https://www.linkedin.com/in/yousef-mohamed-162419382) &nbsp;·&nbsp; [Email](mailto:psyousef60@gmail.com) &nbsp;·&nbsp; [Codeforces](https://codeforces.com/profile/AC_Terror00) &nbsp;·&nbsp; [GitHub](https://github.com/psyousef60-alt)
 
-<sub>Cairo, Egypt · open to AI and data science internships</sub>
+<sub>Kafr el-Sheikh, Egypt · open to AI and data science internships</sub>
 
 </div>
